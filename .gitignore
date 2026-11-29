@@ -1,0 +1,6 @@
+*.duckdb*
+*.csv*
+sources/
+spill/
+run.lock
+__pycache__/
